@@ -1,0 +1,8 @@
+{
+  "name": "find_engine",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@mysten/sui": "^2.13.0"
+  }
+}

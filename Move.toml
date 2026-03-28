@@ -1,0 +1,16 @@
+[package]
+name = "find_engine"
+edition = "2024"         # edition = "legacy" to use legacy (pre-2024) Move
+# license = ""           # e.g., "MIT", "GPL", "Apache 2.0"
+# authors = ["..."]      # e.g., ["Joe Smith (joesmith@noemail.com)", "John Snow (johnsnow@noemail.com)"]
+
+# On-chain (Move): pin framework to a git rev/branch so builds match a network release.
+# Your CLI uses `testnet`; keep `rev` aligned with https://github.com/MystenLabs/sui branches/tags.
+# Read more: https://docs.sui.io/guides/developer/sui-101/move-package-management
+
+[dependencies]
+MoveStdlib = { git = "https://github.com/MystenLabs/sui.git", subdir = "crates/sui-framework/packages/move-stdlib", rev = "testnet" }
+Sui = { git = "https://github.com/MystenLabs/sui.git", subdir = "crates/sui-framework/packages/sui-framework", rev = "testnet" }
+
+[addresses]
+find_engine = "0x0"
